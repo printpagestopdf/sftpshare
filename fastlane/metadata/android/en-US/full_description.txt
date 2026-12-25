@@ -1,0 +1,13 @@
+sftpshare saves content shared from other Android apps to an SFTP server on your network.
+
+<b>Features</b>
+<ul>
+<li>Appears in the Android share sheet for generic content types</li>
+<li>Password or public/private key authentication</li>
+<li>Built-in browser for the configured SFTP directory and its subfolders</li>
+<li>Share remote files with other apps or open them in a matching app</li>
+</ul>
+
+You need access to an SFTP server, such as a NAS or a home server.
+
+sftpshare is free and open source software under the MIT License.
